@@ -21,7 +21,7 @@ const template = readFileSync(join(dist, 'index.html'), 'utf8')
 const esc = (s) =>
   s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
-for (const [path, { title, description }] of Object.entries(pageSeo)) {
+for (const [path, { title, description, jsonLd }] of Object.entries(pageSeo)) {
   const url = `${SITE_URL}${path}`
   const tags = [
     `<title data-prerender>${esc(title)}</title>`,
@@ -31,6 +31,8 @@ for (const [path, { title, description }] of Object.entries(pageSeo)) {
     `<meta data-prerender property="og:description" content="${esc(description)}" />`,
     `<meta data-prerender property="og:url" content="${url}" />`,
     `<meta data-prerender property="og:type" content="website" />`,
+    // Structured data stays in the page (no data-prerender), so search engines always see it
+    ...(jsonLd ? [`<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`] : []),
   ].join('\n    ')
 
   const html = template.replace(/<title>[\s\S]*?<\/title>/, tags)

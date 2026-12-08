@@ -35,6 +35,7 @@ function Footer() {
           <h4>Get in Touch</h4>
           <a href="tel:+17042806683">(704) 280-6683</a>
           <a href="mailto:tax-off@outlook.com">tax-off@outlook.com</a>
+          <Link to="/accounting-services-charlotte-nc">Charlotte, NC</Link>
           <span className="footer-note">Mon–Fri, 7:00 AM – 5:00 PM EST</span>
         </div>
       </div>

@@ -11,6 +11,7 @@ import ContactPage from './pages/ContactPage'
 import BookkeepingPage from './pages/BookkeepingPage'
 import TaxPreparationPage from './pages/TaxPreparationPage'
 import QuickBooksXeroPage from './pages/QuickBooksXeroPage'
+import CharlottePage from './pages/CharlottePage'
 import NotFound from './pages/NotFound'
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
           <Route path="/services/bookkeeping-accounting" element={<BookkeepingPage />} />
           <Route path="/services/quickbooks-xero-proadvisor" element={<QuickBooksXeroPage />} />
           <Route path="/services/tax-preparation" element={<TaxPreparationPage />} />
+          <Route path="/accounting-services-charlotte-nc" element={<CharlottePage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

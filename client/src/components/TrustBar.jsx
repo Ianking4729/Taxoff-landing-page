@@ -4,11 +4,13 @@ import qbLogo from '../assets/quickbooks-online-certification-level-2.png'
 import sageLogo from '../assets/sageintacct.png'
 import bbbLogo from '../assets/bbb.png'
 import toppro from '../assets/top-pro.png'
+import digitsLogo from '../assets/digits-certified-level3.png'
 
 function TrustBar() {
   const logos = [
     { src: qbLogo, alt: 'QuickBooks Certified ProAdvisor', url: 'https://quickbooks.intuit.com/' },
     { src: xeroLogo, alt: 'Xero Certified', url: 'https://www.xero.com/' },
+    { src: digitsLogo, alt: 'Digits Certified Level III', url: 'https://digits.com/' },
     { src: sageLogo, alt: 'Sage Intacct', url: 'https://www.sageintacct.com/' },
     { src: bbbLogo, alt: 'BBB Accredited', url: 'https://www.bbb.org/us/nc/charlotte/profile/accounting/taxoff-llc-0473-92034603' },
     { src: toppro, alt: 'Top ProAdvisor', url: 'https://www.thumbtack.com/nc/charlotte/accounting/taxoff/service/382472038009315338' },
