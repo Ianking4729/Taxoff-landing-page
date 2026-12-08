@@ -25,6 +25,7 @@ const methods = [
     icon: <MapPin size={22} />,
     title: 'Where We Work',
     value: 'Charlotte, NC · Serving clients nationwide',
+    href: '/accounting-services-charlotte-nc',
   },
 ]
 

@@ -26,6 +26,33 @@ export const pageSeo = {
     description:
       'Tax preparation services in Charlotte NC and online. Work with a tax accountant for small business on personal and business returns. From $200.',
   },
+  '/accounting-services-charlotte-nc': {
+    title: 'Accounting & Bookkeeping Services in Charlotte, NC | Taxoff',
+    description:
+      'Accounting, bookkeeping, QuickBooks & Xero and tax preparation services in Charlotte, NC. Certified pros, 100% online. Book a free consultation.',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'AccountingService',
+      name: 'Taxoff',
+      url: 'https://mytaxoff.com/accounting-services-charlotte-nc',
+      telephone: '+1-704-280-6683',
+      email: 'tax-off@outlook.com',
+      areaServed: [
+        { '@type': 'City', name: 'Charlotte', containedInPlace: { '@type': 'State', name: 'North Carolina' } },
+        { '@type': 'AdministrativeArea', name: 'Mecklenburg County, NC' },
+      ],
+      openingHoursSpecification: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '07:00',
+        closes: '17:00',
+      },
+      sameAs: [
+        'https://www.bbb.org/us/nc/charlotte/profile/accounting/taxoff-llc-0473-92034603',
+        'https://www.thumbtack.com/nc/charlotte/accounting/taxoff/service/382472038009315338',
+      ],
+    },
+  },
   '/about': {
     title: 'About Taxoff | QuickBooks Certified Bookkeeper, Charlotte NC',
     description:
