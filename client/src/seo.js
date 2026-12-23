@@ -53,6 +53,42 @@ export const pageSeo = {
       ],
     },
   },
+  '/accounting-services-florida': {
+    title: 'Accounting & Bookkeeping Services in Florida | Taxoff',
+    description:
+      'Online accounting, bookkeeping, QuickBooks & Xero and tax services for Florida small businesses and individuals. Certified pros. Free consultation.',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'AccountingService',
+      name: 'Taxoff',
+      url: 'https://mytaxoff.com/accounting-services-florida',
+      telephone: '+1-704-280-6683',
+      email: 'tax-off@outlook.com',
+      areaServed: { '@type': 'State', name: 'Florida' },
+      sameAs: [
+        'https://www.bbb.org/us/nc/charlotte/profile/accounting/taxoff-llc-0473-92034603',
+        'https://www.thumbtack.com/nc/charlotte/accounting/taxoff/service/382472038009315338',
+      ],
+    },
+  },
+  '/accounting-services-california': {
+    title: 'Accounting & Bookkeeping Services in California | Taxoff',
+    description:
+      'Online accounting, bookkeeping, QuickBooks & Xero and tax services for California small businesses, LLCs and individuals. Certified pros.',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'AccountingService',
+      name: 'Taxoff',
+      url: 'https://mytaxoff.com/accounting-services-california',
+      telephone: '+1-704-280-6683',
+      email: 'tax-off@outlook.com',
+      areaServed: { '@type': 'State', name: 'California' },
+      sameAs: [
+        'https://www.bbb.org/us/nc/charlotte/profile/accounting/taxoff-llc-0473-92034603',
+        'https://www.thumbtack.com/nc/charlotte/accounting/taxoff/service/382472038009315338',
+      ],
+    },
+  },
   '/about': {
     title: 'About Taxoff | QuickBooks Certified Bookkeeper, Charlotte NC',
     description:
